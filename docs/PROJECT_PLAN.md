@@ -27,4 +27,4 @@ All relationships use foreign keys, cascade cleanup for word-owned associations,
 
 ## Level 1 requirements
 
-- `REQ-RAO-001` — Store rao_en requirement files in the rao_en project folder. The requirement is registered in Dash under project `PRJ-002` and its Markdown record is stored in `requirements/` within this project.
+- `REQ-RAO-L001-001` — Store rao_en requirement files in the rao_en project folder. The requirement is registered in Dash under project `PRJ-002` and its Markdown record is stored in `requirements/` within this project.
