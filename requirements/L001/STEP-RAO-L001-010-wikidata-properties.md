@@ -22,7 +22,7 @@ Extend `rao_en` so Wikidata lookups can retain reusable properties and statement
 - Property validation distinguishes syntactically valid properties, known properties, deprecated properties, and unknown properties without silently discarding data.
 - Statements support item, lexeme, string, URL, quantity, time, and coordinate values.
 - Statement rank, qualifiers, references, retrieval time, and source/licence metadata are retained.
-- The initial property mapping documents `P31` (instance of), `P279` (subclass of), `P1889` (different from), `P856` (official website), `P18` (image), `P274` (chemical formula), and `P577` (publication date).
+- The initial property mapping documents and seeds `P31` (instance of), `P279` (subclass of), `P1889` (different from), `P856` (official website), `P18` (image), `P274` (chemical formula), and `P577` (publication date).
 - Duplicate statements are prevented without discarding distinct qualifiers or references.
 - Tests cover Q-items, L-lexemes, P-properties, typed values, qualifiers, references, and malformed identifiers.
 
@@ -37,5 +37,6 @@ Extend `rao_en` so Wikidata lookups can retain reusable properties and statement
 
 - Validation and normalization: `src/wikidata-properties.mjs`
 - Persistence adapter: `src/wikidata-store.mjs`
+- Initial property catalog: `schema/postgres/003_wikidata_property_catalog.sql`
 - Tests: `tests/wikidata-properties.test.mjs`, `tests/wikidata-store.test.mjs`
 - Current evidence: `npm test` passes 11 tests covering Q/L/P identifier validation, typed statements, ranks, qualifiers, references, persistence, and malformed input.

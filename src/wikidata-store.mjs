@@ -32,7 +32,9 @@ export function createWikidataStore({ db }) {
         (property_id, label, description, status, retrieved_at, source_id, licence_id, metadata)
        VALUES ($1, $2, $3, $4, $5, $6, $7, $8::jsonb)
        ON CONFLICT (property_id) DO UPDATE SET
-         label = EXCLUDED.label, description = EXCLUDED.description, status = EXCLUDED.status,
+         label = COALESCE(EXCLUDED.label, wikidata_properties.label),
+         description = COALESCE(EXCLUDED.description, wikidata_properties.description),
+         status = CASE WHEN EXCLUDED.status = 'unknown' THEN wikidata_properties.status ELSE EXCLUDED.status END,
          retrieved_at = EXCLUDED.retrieved_at, source_id = EXCLUDED.source_id,
          licence_id = EXCLUDED.licence_id, metadata = EXCLUDED.metadata
        RETURNING id, property_id`,
