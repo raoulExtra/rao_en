@@ -11,6 +11,7 @@
 {"definition":"A definite article referring to a specific person, thing, or group.","id":"92","notes":"Phrase component of spelling definition.","part_of_speech":"definite article","spelling":"the"}
 {"definition":"A desired result or objective.","id":"112","notes":"AI interaction noun; Wikidata lexeme L4097.","part_of_speech":"noun","spelling":"goal"}
 {"definition":"A distinct thing, object, person, or concept.","id":"129","notes":"Data-model noun; Wikidata lexeme L1393.","part_of_speech":"noun","spelling":"entity"}
+{"definition":"A group or class of things with shared characteristics.","id":"138","notes":"Data-model noun; Wikidata lexeme L1374.","part_of_speech":"noun","spelling":"category"}
 {"definition":"A horizontal record or sequence of values in a table.","id":"130","notes":"Database noun; Wikidata lexeme L7524.","part_of_speech":"noun","spelling":"row"}
 {"definition":"A manner, method, or route for doing or reaching something.","id":"93","notes":"Phrase component of spelling definition; Wikidata lexeme L3221.","part_of_speech":"noun","spelling":"way"}
 {"definition":"A mention, pointer, or source used to identify or support something.","id":"128","notes":"English noun; Wikidata lexeme L5785.","part_of_speech":"noun","spelling":"reference"}
@@ -115,6 +116,7 @@
 {"definition":"The act of moving or handing something from one person or place to another.","id":"48","notes":"Semantic noun associated with send — transfer.","part_of_speech":"noun","spelling":"transfer"}
 {"definition":"The act or process of building or making something.","id":"45","notes":"Semantic noun associated with build — creation.","part_of_speech":"noun","spelling":"construction"}
 {"definition":"The act or process of moving.","id":"46","notes":"Semantic noun associated with come — movement.","part_of_speech":"noun","spelling":"movement"}
+{"definition":"The act or result of organizing things into groups based on shared characteristics.","id":"137","notes":"Data-model noun; Wikidata lexeme L30672.","part_of_speech":"noun","spelling":"classification"}
 {"definition":"The activity or result of forming words in written form.","id":"51","notes":"Semantic noun associated with write — communication.","part_of_speech":"noun","spelling":"writing"}
 {"definition":"The beginning of an activity, process, or period.","id":"120","notes":"English noun; Wikidata lexeme L28008.","part_of_speech":"noun","spelling":"start"}
 {"definition":"The circumstances or information needed to understand something.","id":"110","notes":"AI interaction noun; Wikidata lexeme L6065.","part_of_speech":"noun","spelling":"context"}
