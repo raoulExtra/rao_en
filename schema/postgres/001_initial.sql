@@ -23,6 +23,7 @@ CREATE TABLE IF NOT EXISTS rao_en.words (
     id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
     spelling TEXT NOT NULL,
     normalized_spelling TEXT GENERATED ALWAYS AS (lower(trim(spelling))) STORED,
+    part_of_speech TEXT,
     definition TEXT NOT NULL DEFAULT '',
     notes TEXT NOT NULL DEFAULT '',
     created_at TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP,

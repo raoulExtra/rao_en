@@ -16,7 +16,7 @@ The project should keep these relationships structured, searchable, and traceabl
 
 The initial PostgreSQL schema is in `schema/postgres/001_initial.sql` and uses the `rao_en` schema. It provides:
 
-- `words` for canonical spellings, definitions, and notes
+- `words` for canonical spellings, definitions, part of speech, and notes
 - `exclusions` for excluded alternatives and reasons
 - `word_types` and `word_word_types` for grammatical or other classifications
 - `prefixes`, `suffixes`, and their word relationship tables
