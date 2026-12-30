@@ -30,3 +30,11 @@ npm run db:import
 ```
 
 The export omits volatile timestamps, sorts records deterministically, and the import is duplicate-safe.
+
+For a Git-ready save check, run:
+
+```bash
+npm run db:save
+git add schema data
+git commit -m "Save database state"
+```
