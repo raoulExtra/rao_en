@@ -28,4 +28,4 @@ All relationships use foreign keys, cascade cleanup for word-owned associations,
 ## Level 1 requirements
 
 - `REQ-RAO-L001-001` — Store rao_en requirement files in the rao_en project folder. The requirement is registered in Dash under project `PRJ-002` and its Markdown record is stored in `requirements/L001/` within this project.
-- `REQ-RAO-L001-002` — Support synonyms for words, prefixes, and suffixes, including relationship types, notes, sources, and licences.
+- `REQ-RAO-L001-002` — Support synonyms and `see also` relationships for words, prefixes, and suffixes, including relationship types, notes, sources, and licences.

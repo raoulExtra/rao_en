@@ -13,14 +13,14 @@ document: requirements/L001/REQ-RAO-L001-002-synonym-relationships.md
 
 ## Purpose
 
-The `rao_en` database must represent synonym and related-term relationships for words, prefixes, and suffixes.
+The `rao_en` database must represent synonym, related-term, and `see also` relationships for words, prefixes, and suffixes.
 
 ## Acceptance criteria
 
-- Words can be linked to synonyms and related words.
-- Prefixes can be linked to synonyms, variants, and near-synonyms.
-- Suffixes can be linked to synonyms, variants, and near-synonyms.
-- Each relationship records its type, notes, source, and applicable licence.
+- Words can be linked to synonyms, related words, and `see also` entries.
+- Prefixes can be linked to synonyms, variants, near-synonyms, and `see also` entries.
+- Suffixes can be linked to synonyms, variants, near-synonyms, and `see also` entries.
+- Each relationship records its type—including `see_also`—notes, source, and applicable licence.
 - Relationships can be queried in both directions.
 - Duplicate relationships are prevented.
 - The design supports relationships such as `-able` being a near-synonym of `-er`.
