@@ -40,6 +40,7 @@
 {"definition":"A virtual or presented representation of data or information.","id":"133","notes":"Database/UI noun; Wikidata lexeme L1330.","part_of_speech":"noun","spelling":"view"}
 {"definition":"A written symbol representing a sound or part of a word.","id":"99","notes":"Phrase component of spelling definition; Wikidata lexeme L4178.","part_of_speech":"noun","spelling":"letter"}
 {"definition":"An answer or reaction to a question, request, or input.","id":"104","notes":"AI interaction noun; Wikidata lexeme L5499.","part_of_speech":"noun","spelling":"response"}
+{"definition":"An extent or domain in which objects, concepts, or data are located.","id":"145","notes":"Computing/mathematical noun; Wikidata lexeme L3647.","part_of_speech":"noun","spelling":"space"}
 {"definition":"An instruction or input given to an AI system.","id":"103","notes":"AI interaction noun; Wikidata lexeme L12984.","part_of_speech":"noun","spelling":"prompt"}
 {"definition":"An instrument or software utility used to perform a task.","id":"115","notes":"AI interaction noun; Wikidata lexeme L2236.","part_of_speech":"noun","spelling":"tool"}
 {"definition":"An item or result produced for use or sale.","id":"20","notes":"Extracted from an English gloss of Wikidata lexeme L9.","part_of_speech":"noun","spelling":"product"}
@@ -69,6 +70,7 @@
 {"definition":"Employing something for a purpose.","id":"96","notes":"Inflected form of use; phrase component of spelling definition.","part_of_speech":"verb","spelling":"using"}
 {"definition":"Exist or remain alive; experience life.","id":"31","notes":"High-value existence verb; Wikidata lexeme L4184.","part_of_speech":"verb","spelling":"live"}
 {"definition":"Exist, occur, or have a particular state or identity.","id":"21","notes":"High-value English verb coverage: existence. Wikidata lexeme L1883.","part_of_speech":"verb","spelling":"be"}
+{"definition":"Existing or occurring by means of software or simulation rather than physically.","id":"144","notes":"Computing adjective; Wikidata lexeme L11015.","part_of_speech":"adjective","spelling":"virtual"}
 {"definition":"Express or communicate words or information.","id":"30","notes":"High-value English verb coverage: communication. Wikidata lexeme L381.","part_of_speech":"verb","spelling":"say"}
 {"definition":"Expressing association, origin, or relation.","id":"98","notes":"Phrase component of spelling definition; Wikidata lexeme L2986.","part_of_speech":"preposition","spelling":"of"}
 {"definition":"Expressing movement or transformation to a state or condition.","id":"12","notes":"Extracted from an English gloss of Wikidata lexeme L9.","part_of_speech":"preposition","spelling":"into"}
