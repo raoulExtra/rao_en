@@ -8,6 +8,8 @@
 {"definition":"A declaration or expression of information, opinion, or fact.","id":"66","notes":"English noun; Wikidata lexeme L4696.","part_of_speech":"noun","spelling":"statement"}
 {"definition":"A definite article referring to a specific person, thing, or group.","id":"92","notes":"Phrase component of spelling definition.","part_of_speech":"definite article","spelling":"the"}
 {"definition":"A desired result or objective.","id":"112","notes":"AI interaction noun; Wikidata lexeme L4097.","part_of_speech":"noun","spelling":"goal"}
+{"definition":"A distinct thing, object, person, or concept.","id":"129","notes":"Data-model noun; Wikidata lexeme L1393.","part_of_speech":"noun","spelling":"entity"}
+{"definition":"A horizontal record or sequence of values in a table.","id":"130","notes":"Database noun; Wikidata lexeme L7524.","part_of_speech":"noun","spelling":"row"}
 {"definition":"A manner, method, or route for doing or reaching something.","id":"93","notes":"Phrase component of spelling definition; Wikidata lexeme L3221.","part_of_speech":"noun","spelling":"way"}
 {"definition":"A mention, pointer, or source used to identify or support something.","id":"128","notes":"English noun; Wikidata lexeme L5785.","part_of_speech":"noun","spelling":"reference"}
 {"definition":"A particular order in which related things follow one another.","id":"97","notes":"Phrase component of spelling definition; Wikidata lexeme L6469.","part_of_speech":"noun","spelling":"sequence"}
@@ -26,10 +28,13 @@
 {"definition":"A serious disagreement, incompatibility, or active opposition.","id":"85","notes":"English noun; Wikidata lexeme L6360.","part_of_speech":"noun","spelling":"conflict"}
 {"definition":"A state, circumstance, or requirement that affects something.","id":"86","notes":"English noun; Wikidata lexeme L3950.","part_of_speech":"noun","spelling":"condition"}
 {"definition":"A statement explaining the meaning of a word, phrase, or concept.","id":"91","notes":"English noun; Wikidata lexeme L7493.","part_of_speech":"noun","spelling":"definition"}
+{"definition":"A structured arrangement of data in rows and columns.","id":"132","notes":"Database noun; Wikidata lexeme L513.","part_of_speech":"noun","spelling":"table"}
 {"definition":"A subject or matter discussed, studied, or addressed.","id":"124","notes":"English noun; Wikidata lexeme L6923.","part_of_speech":"noun","spelling":"topic"}
 {"definition":"A subject, issue, or substance under consideration.","id":"126","notes":"English noun; Wikidata lexeme L2895.","part_of_speech":"noun","spelling":"matter"}
 {"definition":"A thing that is known or proven to be true.","id":"65","notes":"English noun; Wikidata lexeme L4051.","part_of_speech":"noun","spelling":"fact"}
 {"definition":"A unit of language consisting of one or more spoken or written sounds or letters.","id":"94","notes":"Phrase component of spelling definition; Wikidata lexeme L3345.","part_of_speech":"noun","spelling":"word"}
+{"definition":"A vertical field or sequence of values in a table.","id":"131","notes":"Database noun; Wikidata lexeme L8944.","part_of_speech":"noun","spelling":"column"}
+{"definition":"A virtual or presented representation of data or information.","id":"133","notes":"Database/UI noun; Wikidata lexeme L1330.","part_of_speech":"noun","spelling":"view"}
 {"definition":"A written symbol representing a sound or part of a word.","id":"99","notes":"Phrase component of spelling definition; Wikidata lexeme L4178.","part_of_speech":"noun","spelling":"letter"}
 {"definition":"An answer or reaction to a question, request, or input.","id":"104","notes":"AI interaction noun; Wikidata lexeme L5499.","part_of_speech":"noun","spelling":"response"}
 {"definition":"An instruction or input given to an AI system.","id":"103","notes":"AI interaction noun; Wikidata lexeme L12984.","part_of_speech":"noun","spelling":"prompt"}
