@@ -6,7 +6,7 @@ status: proposed
 priority: P1
 title: Store rao_en requirement files in the rao_en project folder
 depends_on: []
-document: requirements/REQ-RAO-L001-001-project-local-requirement-files.md
+document: requirements/L001/REQ-RAO-L001-001-project-local-requirement-files.md
 ---
 
 # REQ-RAO-L001-001 — Store rao_en requirement files in the rao_en project folder
