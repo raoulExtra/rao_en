@@ -1,0 +1,62 @@
+{"id":"1","meaning":"Able to be done; fit to be done.","notes":"Adjective-forming suffix. Comparative: more -able. Superlative: most -able. Senses and examples: able to be done or fit to be done — move + -able → movable (able to be moved); amend + -able → amendable (able to be amended). Relevant to or suitable to, in accordance with — fashion + -able → fashionable (relevant to fashion); season + -able → seasonable (suitable to season). Giving, or inclined to — pleasure + -able → pleasurable (giving pleasure); peace + -able → peaceable (inclined to peace). Colloquial: inviting or encouraging a specified behavior; near-synonym: -er (etymology 1, suffix sense 2) — punch + -able → punchable (inviting being punched); kiss + -able → kissable (evoking the desire to be kissed). Subject to — report + -able → reportable (subject to be reported); tax + -able → taxable (subject to be taxed). Due to be — pay + -able → payable (due to be paid).","value":"-able"}
+{"id":"10","meaning":"An action, process, result, or state.","notes":"Noun-forming suffix. Examples: creation, action, separation.","value":"-tion"}
+{"id":"11","meaning":"An action, process, result, or state.","notes":"Variant of -tion in many formations. Examples: decision, expansion, admission.","value":"-sion"}
+{"id":"12","meaning":"A state, condition, relationship, skill, or office.","notes":"Noun-forming suffix. Examples: friendship, leadership, scholarship.","value":"-ship"}
+{"id":"13","meaning":"A state, condition, period, or collective group.","notes":"Noun-forming suffix. Examples: childhood, likelihood, neighborhood.","value":"-hood"}
+{"id":"14","meaning":"A state, domain, condition, or collective realm.","notes":"Noun-forming suffix. Examples: freedom, kingdom, wisdom.","value":"-dom"}
+{"id":"15","meaning":"Full of, characterized by, or tending to.","notes":"Adjective-forming suffix. Examples: helpful, hopeful, beautiful.","value":"-ful"}
+{"id":"16","meaning":"Without, lacking, or free from.","notes":"Adjective-forming suffix. Examples: careless, powerless, endless.","value":"-less"}
+{"id":"17","meaning":"In a manner or relating to an adjective.","notes":"Adverb-forming suffix; also adjective-forming in some words. Examples: quickly, happily, friendly.","value":"-ly"}
+{"id":"18","meaning":"Full of, characterized by, or having the quality of.","notes":"Adjective-forming suffix. Examples: dangerous, famous, joyous.","value":"-ous"}
+{"id":"19","meaning":"Having the nature of, tending to, or performing.","notes":"Adjective-forming suffix. Examples: active, creative, defensive.","value":"-ive"}
+{"id":"2","meaning":"The action denoted by a verb or its result.","notes":"Noun-forming suffix. Countable and uncountable. Plural: -ments. Attached to a verb to form a noun. See also: -ent.","value":"-ment"}
+{"id":"20","meaning":"Relating to, characterized by, or pertaining to.","notes":"Adjective-forming suffix. Examples: natural, cultural, personal.","value":"-al"}
+{"id":"21","meaning":"Relating to, characterized by, or pertaining to.","notes":"Adjective-forming suffix. Examples: atomic, historic, poetic.","value":"-ic"}
+{"id":"22","meaning":"Make, become, or treat as.","notes":"Verb-forming suffix. Examples: modernize, organize, prioritize.","value":"-ize"}
+{"id":"23","meaning":"Make or become; made of.","notes":"Verb- or adjective-forming suffix. Examples: strengthen, widen, wooden.","value":"-en"}
+{"id":"24","meaning":"In the direction of or toward.","notes":"Adverb- or adjective-forming suffix. Examples: forward, homeward, eastward.","value":"-ward"}
+{"id":"25","meaning":"In relation to, in the manner of, or with regard to.","notes":"Adverb-forming suffix. Examples: clockwise, otherwise, budget-wise.","value":"-wise"}
+{"id":"26","meaning":"A state, quality, action, or instance.","notes":"Noun-forming suffix. Examples: attendance, importance, performance.","value":"-ance"}
+{"id":"27","meaning":"A state, quality, action, or instance.","notes":"Noun-forming suffix. Examples: presence, difference, existence.","value":"-ence"}
+{"id":"28","meaning":"A state, quality, or condition.","notes":"Noun-forming suffix. Examples: vacancy, expectancy, consultancy.","value":"-ancy"}
+{"id":"29","meaning":"A state, quality, or condition.","notes":"Noun-forming suffix. Examples: efficiency, dependency, urgency.","value":"-ency"}
+{"id":"3","meaning":"Causing, doing, or promoting a certain action; one that causes, does, or promotes a certain action.","notes":"Etymology: Middle English -ent, also -ant and -aunt, from Old French -ent and Latin -ēns / -entem. Pronunciation: /ənt/; India: /enʈ/. Homophone: -ant. Examples: absorbent, efficient, agent, deterrent. Usage: adjectives ending in -ent are often accompanied by derived nouns ending in -ence or -ency, such as cadence and ardency. See also: Appendix:Variations of \"ent\".","value":"-ent"}
+{"id":"30","meaning":"An action, process, result, or state.","notes":"Noun-forming suffix, often forming nouns from verbs. Examples: organization, preparation, classification.","value":"-ation"}
+{"id":"31","meaning":"The process of making or becoming.","notes":"Noun-forming suffix. Examples: clarification, modification, classification.","value":"-ification"}
+{"id":"32","meaning":"Make, cause to become, or render.","notes":"Verb-forming suffix. Examples: simplify, clarify, solidify.","value":"-ify"}
+{"id":"33","meaning":"Cause to become, make, or perform an action.","notes":"Verb-forming suffix; also adjective- and noun-forming in some words. Examples: activate, regulate, candidate.","value":"-ate"}
+{"id":"34","meaning":"Somewhat, approximately, like, or characteristic of.","notes":"Adjective-forming suffix. Examples: greenish, childish, Spanish.","value":"-ish"}
+{"id":"35","meaning":"In the style or manner of; resembling.","notes":"Adjective-forming suffix. Examples: picturesque, Kafkaesque, statuesque.","value":"-esque"}
+{"id":"36","meaning":"Resembling or characteristic of.","notes":"Adjective-forming suffix. Examples: childlike, businesslike, dreamlike.","value":"-like"}
+{"id":"37","meaning":"Small, feminine, or a related version of.","notes":"Noun-forming suffix. Examples: kitchenette, cigarette, usherette.","value":"-ette"}
+{"id":"38","meaning":"Small or diminutive version of.","notes":"Noun-forming suffix. Examples: booklet, piglet, ringlet.","value":"-let"}
+{"id":"39","meaning":"Small, young, or associated with.","notes":"Noun-forming suffix. Examples: duckling, underling, hireling.","value":"-ling"}
+{"id":"4","meaning":"One who or that which performs an action; comparative degree.","notes":"Agent-forming and comparative suffix. Examples: teacher, faster. Can be a near-synonym of -able in some contexts.","value":"-er"}
+{"id":"40","meaning":"A person associated with an activity or quality.","notes":"Noun-forming suffix. Examples: youngster, trickster, roadster.","value":"-ster"}
+{"id":"41","meaning":"A female person or counterpart.","notes":"Feminine person-forming suffix. Examples: actress, hostess, lioness.","value":"-ess"}
+{"id":"42","meaning":"Rule, government, or authority by a specified group or principle.","notes":"Noun-forming suffix. Examples: democracy, bureaucracy, aristocracy.","value":"-cracy"}
+{"id":"43","meaning":"Writing, recording, description, or representation.","notes":"Noun-forming suffix. Examples: geography, biography, photography.","value":"-graphy"}
+{"id":"44","meaning":"Study, discourse, or field of knowledge.","notes":"Noun-forming suffix. Examples: biology, geology, psychology.","value":"-logy"}
+{"id":"45","meaning":"An instrument for viewing or examining.","notes":"Noun-forming suffix. Examples: microscope, telescope, endoscope.","value":"-scope"}
+{"id":"46","meaning":"Fear or aversion to a specified thing.","notes":"Noun-forming suffix. Examples: arachnophobia, xenophobia, claustrophobia.","value":"-phobia"}
+{"id":"47","meaning":"A person or thing that loves or is attracted to a specified thing.","notes":"Noun-forming suffix. Examples: bibliophile, audiophile, francophile.","value":"-phile"}
+{"id":"48","meaning":"Plural or third-person singular present tense.","notes":"Inflectional suffix. Examples: cats, runs.","value":"-s"}
+{"id":"49","meaning":"Plural or third-person singular present tense after certain stems.","notes":"Inflectional suffix. Examples: watches, passes, goes.","value":"-es"}
+{"id":"5","meaning":"One who or that which performs an action.","notes":"Agent-forming suffix. Examples: actor, generator.","value":"-or"}
+{"id":"50","meaning":"Past tense or past participle.","notes":"Inflectional suffix. Examples: walked, painted, finished.","value":"-ed"}
+{"id":"51","meaning":"Present participle, gerund, or ongoing action.","notes":"Inflectional and noun-forming suffix. Examples: running, reading, swimming.","value":"-ing"}
+{"id":"52","meaning":"Characterized by, full of, or inclined to.","notes":"Adjective-forming suffix. Examples: rainy, sleepy, dusty.","value":"-y"}
+{"id":"53","meaning":"Relating to, connected with, or serving as.","notes":"Adjective- or noun-forming suffix. Examples: customary, dietary, revolutionary.","value":"-ary"}
+{"id":"54","meaning":"Place, practice, collection, or condition.","notes":"Noun-forming suffix. Examples: bakery, machinery, bravery.","value":"-ery"}
+{"id":"55","meaning":"Place, practice, collection, or condition.","notes":"Variant of -ery in some formations. Examples: surgery, artistry, treatery.","value":"-ry"}
+{"id":"56","meaning":"Action, result, collection, place, or condition.","notes":"Noun-forming suffix. Examples: breakage, acreage, storage.","value":"-age"}
+{"id":"57","meaning":"State, quality, or condition.","notes":"Noun-forming suffix. Examples: privacy, accuracy, democracy.","value":"-acy"}
+{"id":"58","meaning":"Possessing or characterized by a quality.","notes":"Adjective-forming suffix. Examples: curious, religious, spacious.","value":"-ious"}
+{"id":"59","meaning":"Resistant to or protected against.","notes":"Adjective-forming suffix. Examples: waterproof, foolproof, tamper-proof.","value":"-proof"}
+{"id":"6","meaning":"A person associated with a practice, doctrine, or profession.","notes":"Person-forming suffix. Examples: artist, biologist, socialist.","value":"-ist"}
+{"id":"60","meaning":"Without or free from.","notes":"Adjective-forming suffix. Examples: sugar-free, error-free, smoke-free.","value":"-free"}
+{"id":"61","meaning":"Founded on, organized around, or derived from.","notes":"Adjective-forming suffix. Examples: evidence-based, community-based, cloud-based.","value":"-based"}
+{"id":"62","meaning":"Centered on or focused around.","notes":"Adjective-forming suffix. Examples: human-centric, Afrocentric, user-centric.","value":"-centric"}
+{"id":"7","meaning":"A doctrine, system, practice, or characteristic.","notes":"Noun-forming suffix. Examples: realism, capitalism, heroism.","value":"-ism"}
+{"id":"8","meaning":"A state, quality, or condition.","notes":"Noun-forming suffix, usually attached to adjectives. Examples: kindness, darkness.","value":"-ness"}
+{"id":"9","meaning":"A state, quality, or condition.","notes":"Abstract noun-forming suffix. Examples: clarity, equality, activity.","value":"-ity"}

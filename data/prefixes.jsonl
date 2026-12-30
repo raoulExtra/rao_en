@@ -1,0 +1,125 @@
+{"id":"1","meaning":"Away from, without.","notes":"Related form: abs-. Examples from source [2]: abduction, abdomen. Categories: Abstract; Spatial.","value":"ab-"}
+{"id":"10","meaning":"Doing, enacting, forming a verb.","notes":"No longer productive. Examples: accouple, admarginate, admixture, attune. Source [1]. Categories: Abstract; Completion.","value":"ad-"}
+{"id":"100","meaning":"Beyond, about itself, or transformation.","notes":"Examples: metadata, metamorphosis. Categories: Abstract; Change.","value":"meta-"}
+{"id":"101","meaning":"All, everywhere, or universal.","notes":"Examples: omniscient, omnidirectional. Categories: Composition; Spatial.","value":"omni-"}
+{"id":"102","meaning":"Beyond, outside, or surpassing.","notes":"Examples: outside, outperform. Categories: Spatial; Ranking.","value":"out-"}
+{"id":"106","meaning":"Together, with, or same.","notes":"Related form: sym-. Examples: synthesis, synchronize. Categories: Relation.","value":"syn-"}
+{"id":"107","meaning":"Together, with, or same.","notes":"Variant of syn- before certain consonants. Examples: symmetry, symbiosis. Categories: Relation.","value":"sym-"}
+{"id":"108","meaning":"Beyond, extreme, or excessively.","notes":"Examples: ultraviolet, ultramodern. Categories: Degree; Ranking.","value":"ultra-"}
+{"id":"109","meaning":"In place of, deputy, or secondary.","notes":"Examples: vice-president, vice-chair. Categories: Ranking; Substitution.","value":"vice-"}
+{"id":"11","meaning":"Away, from, off.","notes":"Categories: Abstract; Spatial.","value":"af-"}
+{"id":"12","meaning":"Previously, before.","notes":"Categories: Abstract; Temporal.","value":"afore-"}
+{"id":"13","meaning":"African.","notes":"Examples: Afrocentric, Afropop. Categories: Proper nouns; Regions.","value":"Afro-"}
+{"id":"130","meaning":"Air, atmosphere, or flight.","notes":"Examples: aeronautics, aerospace. Categories: Nature; Spatial.","value":"aero-"}
+{"id":"131","meaning":"Star, space, or celestial body.","notes":"Examples: astronomy, astronaut. Categories: Nature; Spatial.","value":"astro-"}
+{"id":"132","meaning":"Heart.","notes":"Examples: cardiology, cardiovascular. Categories: Body; Medical.","value":"cardio-"}
+{"id":"133","meaning":"Head or brain.","notes":"Examples: cephalopod, cephalometry. Categories: Body; Medical.","value":"cephalo-"}
+{"id":"134","meaning":"Skin.","notes":"Examples: dermatology, dermatological. Categories: Body; Medical.","value":"dermato-"}
+{"id":"135","meaning":"Stomach or digestion.","notes":"Examples: gastronomy, gastrointestinal. Categories: Body; Medical.","value":"gastro-"}
+{"id":"136","meaning":"Equal, same, or constant.","notes":"Examples: isometric, isotope. Categories: Abstract; Composition.","value":"iso-"}
+{"id":"137","meaning":"Large-scale or long-range.","notes":"Examples: macroeconomics, macroscopic. Categories: Quantity; Size.","value":"macro-"}
+{"id":"138","meaning":"Large, greatest, or maximum.","notes":"Examples: maximal, maxiskirt. Categories: Quantity; Degree.","value":"maxi-"}
+{"id":"139","meaning":"Small, reduced, or miniature.","notes":"Examples: minibus, miniskirt. Categories: Quantity; Size.","value":"mini-"}
+{"id":"14","meaning":"Positioned at or near the back.","notes":"Categories: Abstract; Spatial.","value":"aft-"}
+{"id":"140","meaning":"Nerve or nervous system.","notes":"Examples: neurology, neuroplasticity. Categories: Body; Medical.","value":"neuro-"}
+{"id":"141","meaning":"Straight, correct, or conventional.","notes":"Examples: orthography, orthodontics. Categories: Evaluation; Classification.","value":"ortho-"}
+{"id":"142","meaning":"Mouth or oral region.","notes":"Examples: orofacial, oropharyngeal. Categories: Body; Medical.","value":"oro-"}
+{"id":"143","meaning":"By or of oneself.","notes":"Examples: self-aware, self-taught. Categories: Agency; Abstract.","value":"self-"}
+{"id":"144","meaning":"Heat or temperature.","notes":"Examples: thermometer, thermodynamics. Categories: Physical properties; Energy.","value":"thermo-"}
+{"id":"145","meaning":"Poison or toxicity.","notes":"Examples: toxicology, toxicogenic. Categories: Chemical substances; Medical.","value":"toxico-"}
+{"id":"146","meaning":"One, single, or united.","notes":"Examples: uniform, unilateral. Categories: Quantity; Composition.","value":"uni-"}
+{"id":"147","meaning":"Foreign, strange, or alien.","notes":"Examples: xenophobia, xenograft. Categories: Relation; Classification.","value":"xeno-"}
+{"id":"148","meaning":"Animal or animals.","notes":"Examples: zoology, zooplankton. Categories: Nature.","value":"zoo-"}
+{"id":"15","meaning":"With contrary, subordinate, or remote effect; denoting hindrance, setback, inferiority, etc.","notes":"Unproductive. Examples: afterdeal, aftertale. Source [1]. Categories: Abstract; Ranking.","value":"after-"}
+{"id":"16","meaning":"Once more, again.","notes":"Unproductive. Example: againrising. Source [1]. Categories: Abstract; Temporal.","value":"again-"}
+{"id":"17","meaning":"Agriculture.","notes":"Related forms: agri-, agrio-, agro-. Examples: acroecology, agrochemical, agrophotovoltaics. Source [3]. Categories: Human activities; Other human activities.","value":"agr-"}
+{"id":"18","meaning":"Agriculture.","notes":"Related forms: agr-, agrio-, agro-. Examples: acroecology, agrochemical, agrophotovoltaics. Source [3]. Categories: Human activities; Other human activities.","value":"agri-"}
+{"id":"19","meaning":"Agriculture.","notes":"Related forms: agr-, agri-, agro-. Examples: acroecology, agrochemical, agrophotovoltaics. Source [3]. Categories: Human activities; Other human activities.","value":"agrio-"}
+{"id":"2","meaning":"Away from, without.","notes":"Related form: ab-. Examples from source [2]: abduction, abdomen. Categories: Abstract; Spatial.","value":"abs-"}
+{"id":"20","meaning":"Agriculture.","notes":"Related forms: agr-, agri-, agrio-. Examples: acroecology, agrochemical, agrophotovoltaics. Source [3]. Categories: Human activities; Other human activities.","value":"agro-"}
+{"id":"21","meaning":"White.","notes":"Related forms: alba-, albi-, albin-, albino-, albo-, albu-. Examples from source [2]: albino, tunica albica. Source markers: albi-/albu- [3]; albin- [6]. Categories: Colours, shapes, and textures; Colours; Shades.","value":"alb-"}
+{"id":"22","meaning":"White.","notes":"Related forms: alb-, albi-, albin-, albino-, albo-, albu-. Examples from source [2]: albino, tunica albica. Source markers: albi-/albu- [3]; albin- [6]. Categories: Colours, shapes, and textures; Colours; Shades.","value":"alba-"}
+{"id":"23","meaning":"White.","notes":"Related forms: alb-, alba-, albin-, albino-, albo-, albu-. Examples from source [2]: albino, tunica albica. Source [3]. Source marker for albin-: [6]. Categories: Colours, shapes, and textures; Colours; Shades.","value":"albi-"}
+{"id":"24","meaning":"White.","notes":"Related forms: alb-, alba-, albi-, albino-, albo-, albu-. Examples from source [2]: albino, tunica albica. Source [6]. Categories: Colours, shapes, and textures; Colours; Shades.","value":"albin-"}
+{"id":"25","meaning":"White.","notes":"Related forms: alb-, alba-, albi-, albin-, albo-, albu-. Examples from source [2]: albino, tunica albica. Source markers: albi-/albu- [3]; albin- [6]. Categories: Colours, shapes, and textures; Colours; Shades.","value":"albino-"}
+{"id":"26","meaning":"White.","notes":"Related forms: alb-, alba-, albi-, albin-, albino-, albu-. Examples from source [2]: albino, tunica albica. Source markers: albi-/albu- [3]; albin- [6]. Categories: Colours, shapes, and textures; Colours; Shades.","value":"albo-"}
+{"id":"27","meaning":"White.","notes":"Related forms: alb-, alba-, albi-, albin-, albino-, albo-. Examples from source [2]: albino, tunica albica. Source [3]. Source marker for albin-: [6]. Categories: Colours, shapes, and textures; Colours; Shades.","value":"albu-"}
+{"id":"28","meaning":"Alcohol.","notes":"Categories: Chemical substances; Functional groups.","value":"alco-"}
+{"id":"29","meaning":"Complete, general.","notes":"Related form: all-. Examples: all-knowing, all-important. Categories: Abstract; Composition.","value":"al-"}
+{"id":"3","meaning":"To, toward, near.","notes":"Categories: Abstract; Spatial.","value":"ac-"}
+{"id":"30","meaning":"Complete, general.","notes":"Related form: al-. Examples: all-knowing, all-important. Categories: Abstract; Composition.","value":"all-"}
+{"id":"31","meaning":"Against, opposed to.","notes":"Examples: antisocial, antibiotic. Categories: Relation; Negation.","value":"anti-"}
+{"id":"32","meaning":"Self, own.","notes":"Examples: autobiography, automatic. Categories: Abstract; Agency.","value":"auto-"}
+{"id":"33","meaning":"Two, twice.","notes":"Examples: bicycle, bilingual. Categories: Quantity.","value":"bi-"}
+{"id":"34","meaning":"Together, jointly.","notes":"Examples: cooperate, coauthor. Categories: Relation.","value":"co-"}
+{"id":"35","meaning":"Down, away, removal, or reversal.","notes":"Examples: defrost, devalue. Categories: Spatial; Change.","value":"de-"}
+{"id":"36","meaning":"Apart, not, or opposite of.","notes":"Examples: disconnect, disagree. Categories: Negation; Relation.","value":"dis-"}
+{"id":"37","meaning":"Put into or cause to be.","notes":"Related form: em-. Examples: enable, empower. Categories: Change; Agency.","value":"en-"}
+{"id":"38","meaning":"Put into or cause to be.","notes":"Related form: en-. Examples: empower, embolden. Categories: Change; Agency.","value":"em-"}
+{"id":"39","meaning":"Out; former.","notes":"Examples: export, ex-president. Categories: Spatial; Temporal.","value":"ex-"}
+{"id":"4","meaning":"Bitter, sour, sharp.","notes":"Categories: Physical properties; Tasteable properties.","value":"acer-"}
+{"id":"40","meaning":"Outside, beyond, or additional.","notes":"Examples: extraordinary, extracurricular. Categories: Spatial; Quantity.","value":"extra-"}
+{"id":"41","meaning":"Between, among.","notes":"Examples: international, interact. Categories: Spatial; Relation.","value":"inter-"}
+{"id":"42","meaning":"Small; one millionth.","notes":"Examples: microscope, microeconomics. Categories: Quantity; Size.","value":"micro-"}
+{"id":"43","meaning":"Many, multiple.","notes":"Examples: multilingual, multimedia. Categories: Quantity.","value":"multi-"}
+{"id":"44","meaning":"Before, earlier.","notes":"Examples: preview, prehistoric. Categories: Temporal.","value":"pre-"}
+{"id":"45","meaning":"After, later.","notes":"Examples: postwar, postgraduate. Categories: Temporal.","value":"post-"}
+{"id":"46","meaning":"Again, back.","notes":"Examples: rebuild, reconsider. Categories: Temporal; Change.","value":"re-"}
+{"id":"47","meaning":"Under, below, or secondary.","notes":"Examples: submarine, subsection. Categories: Spatial; Ranking.","value":"sub-"}
+{"id":"48","meaning":"Above, beyond, or very.","notes":"Examples: supermarket, superhuman. Categories: Spatial; Degree.","value":"super-"}
+{"id":"49","meaning":"Across, through, or change.","notes":"Examples: transport, transform. Categories: Spatial; Change.","value":"trans-"}
+{"id":"5","meaning":"The acid of a tautomeric compound.","notes":"Domain: chemistry. Source [3]. Categories: Chemical substances; Acids.","value":"aci-"}
+{"id":"50","meaning":"Not, opposite, or reversal.","notes":"Examples: unhappy, unlock. Categories: Negation; Change.","value":"un-"}
+{"id":"51","meaning":"Against, in opposition to, or in response to.","notes":"Examples: counterattack, counterargument. Categories: Relation; Negation.","value":"counter-"}
+{"id":"52","meaning":"Toward a lower position, amount, or state.","notes":"Examples: downhill, downgrade. Categories: Spatial; Change.","value":"down-"}
+{"id":"53","meaning":"Before, in front, or toward the front.","notes":"Examples: forecast, forehead. Categories: Temporal; Spatial.","value":"fore-"}
+{"id":"54","meaning":"Over, excessive, or beyond normal.","notes":"Examples: hyperactive, hypersensitive. Categories: Quantity; Degree.","value":"hyper-"}
+{"id":"55","meaning":"Under, below, or deficient.","notes":"Examples: hypodermic, hypothermia. Categories: Spatial; Degree.","value":"hypo-"}
+{"id":"56","meaning":"Not; in, into, or toward.","notes":"Variant of in- before certain consonants. Examples: impossible, implant. Categories: Negation; Spatial.","value":"im-"}
+{"id":"57","meaning":"Not; in, into, or toward.","notes":"Examples: inactive, insert. Categories: Negation; Spatial.","value":"in-"}
+{"id":"58","meaning":"One, single, or alone.","notes":"Examples: monologue, monochrome. Categories: Quantity.","value":"mono-"}
+{"id":"59","meaning":"Wrongly, badly, or incorrectly.","notes":"Examples: misunderstand, miscalculate. Categories: Negation; Evaluation.","value":"mis-"}
+{"id":"6","meaning":"Located or positioned at the top; uppermost.","notes":"Related forms: acro-, akro-. Examples: acrodendrophile, acropleustophyte, acrotrophic. Source [03]. Categories: Abstract; Spatial.","value":"acr-"}
+{"id":"60","meaning":"Not, lacking, or outside a category.","notes":"Examples: nonhuman, nonfiction. Categories: Negation; Classification.","value":"non-"}
+{"id":"61","meaning":"Above, excessive, or too much.","notes":"Examples: overcook, overestimate. Categories: Spatial; Degree.","value":"over-"}
+{"id":"62","meaning":"Beside, alongside, related to, or beyond.","notes":"Examples: paralegal, paranormal. Categories: Spatial; Relation.","value":"para-"}
+{"id":"63","meaning":"Around, surrounding.","notes":"Examples: perimeter, pericardium. Categories: Spatial.","value":"peri-"}
+{"id":"64","meaning":"Forward, in favor of, or before.","notes":"Examples: proceed, pro-democracy. Categories: Spatial; Relation.","value":"pro-"}
+{"id":"65","meaning":"Half, partly, or partially.","notes":"Examples: semicircle, semiconscious. Categories: Quantity; Degree.","value":"semi-"}
+{"id":"66","meaning":"At a distance; remote.","notes":"Examples: telephone, television. Categories: Spatial; Communication.","value":"tele-"}
+{"id":"67","meaning":"Three, threefold.","notes":"Examples: triangle, trilingual. Categories: Quantity.","value":"tri-"}
+{"id":"68","meaning":"Below, beneath, insufficiently, or subordinate.","notes":"Examples: underground, underestimate. Categories: Spatial; Degree; Ranking.","value":"under-"}
+{"id":"69","meaning":"Toward a higher position, amount, or state.","notes":"Examples: uphill, upgrade. Categories: Spatial; Change.","value":"up-"}
+{"id":"7","meaning":"Located or positioned at the top; uppermost.","notes":"Related forms: acr-, akro-. Examples: acrodendrophile, acropleustophyte, acrotrophic. Source [03]. Categories: Abstract; Spatial.","value":"acro-"}
+{"id":"70","meaning":"Chief, principal, or highest in rank.","notes":"Examples: archbishop, archrival. Categories: Ranking.","value":"arch-"}
+{"id":"71","meaning":"Good, well, or favorable.","notes":"Examples: benefit, benevolent. Categories: Evaluation.","value":"bene-"}
+{"id":"72","meaning":"Bad, wrong, or harmful.","notes":"Examples: malfunction, malicious. Categories: Evaluation; Negation.","value":"mal-"}
+{"id":"73","meaning":"New, recent, or revived.","notes":"Examples: neologism, neoclassical. Categories: Temporal; Change.","value":"neo-"}
+{"id":"74","meaning":"Ancient, old, or prehistoric.","notes":"Examples: paleontology, paleozoic. Categories: Temporal.","value":"paleo-"}
+{"id":"75","meaning":"All, entire, or involving everything.","notes":"Examples: pandemic, pan-American. Categories: Composition; Quantity.","value":"pan-"}
+{"id":"76","meaning":"Many, much, or multiple.","notes":"Examples: polygon, polyglot. Categories: Quantity.","value":"poly-"}
+{"id":"77","meaning":"False, imitation, or not genuine.","notes":"Examples: pseudonym, pseudoscience. Categories: Evaluation; Negation.","value":"pseudo-"}
+{"id":"78","meaning":"Almost, partly, or resembling but not fully.","notes":"Examples: quasi-judicial, quasiparticle. Categories: Degree; Classification.","value":"quasi-"}
+{"id":"79","meaning":"Backward, behind, or relating to the past.","notes":"Examples: retrospect, retroactive. Categories: Temporal; Spatial.","value":"retro-"}
+{"id":"8","meaning":"Located or positioned at the top; uppermost.","notes":"Related forms: acr-, acro-. Examples: acrodendrophile, acropleustophyte, acrotrophic. Source [03]. Categories: Abstract; Spatial.","value":"akro-"}
+{"id":"80","meaning":"Environment, ecology, or habitat.","notes":"Examples: ecosystem, ecotourism. Categories: Nature; Human activities.","value":"eco-"}
+{"id":"81","meaning":"Earth, ground, or geography.","notes":"Examples: geology, geospatial. Categories: Nature; Spatial.","value":"geo-"}
+{"id":"82","meaning":"Life or living organisms.","notes":"Examples: biology, biodegradable. Categories: Nature.","value":"bio-"}
+{"id":"83","meaning":"Time.","notes":"Examples: chronology, chronometer. Categories: Temporal.","value":"chrono-"}
+{"id":"84","meaning":"Water.","notes":"Examples: hydrology, hydroelectric. Categories: Nature; Chemical substances.","value":"hydro-"}
+{"id":"85","meaning":"Electricity or electrical energy.","notes":"Examples: electromagnetic, electrolysis. Categories: Physical properties; Energy.","value":"electro-"}
+{"id":"86","meaning":"Light or relating to photography.","notes":"Examples: photosynthesis, photograph. Categories: Physical properties; Communication.","value":"photo-"}
+{"id":"87","meaning":"Society or social relations.","notes":"Examples: sociology, socioeconomic. Categories: Human activities; Social relations.","value":"socio-"}
+{"id":"88","meaning":"Technology or technical systems.","notes":"Examples: technological, technocracy. Categories: Human activities; Technology.","value":"techno-"}
+{"id":"89","meaning":"Very small; one billionth.","notes":"Examples: nanotechnology, nanometer. Categories: Quantity; Size.","value":"nano-"}
+{"id":"9","meaning":"Sudden.","notes":"Source [3]. Categories: Abstract; Temporal.","value":"acu-"}
+{"id":"90","meaning":"Not, without, or lacking.","notes":"Examples: amoral, atypical. Categories: Negation.","value":"a-"}
+{"id":"91","meaning":"Not, without, or lacking.","notes":"Variant of a- before vowel sounds. Examples: anaerobic, anonymous. Categories: Negation.","value":"an-"}
+{"id":"92","meaning":"Before, prior to, or in front of.","notes":"Examples: antebellum, antecedent. Categories: Temporal; Spatial.","value":"ante-"}
+{"id":"93","meaning":"Around, surrounding.","notes":"Examples: circumference, circumnavigate. Categories: Spatial.","value":"circum-"}
+{"id":"94","meaning":"Together, with, or jointly.","notes":"Variant of con- before certain consonants. Examples: combine, communicate. Categories: Relation.","value":"com-"}
+{"id":"95","meaning":"Together, with, or jointly.","notes":"Related forms: com-, col-, cor-. Examples: connect, cooperate. Categories: Relation.","value":"con-"}
+{"id":"96","meaning":"Together, with, or jointly.","notes":"Variant of con-. Examples: correspond, correlate. Categories: Relation.","value":"cor-"}
+{"id":"97","meaning":"Within, inside, or internal.","notes":"Examples: intramural, intracellular. Categories: Spatial.","value":"intra-"}
+{"id":"98","meaning":"Into, inward, or introductory.","notes":"Examples: introduce, introspection. Categories: Spatial; Communication.","value":"intro-"}
+{"id":"99","meaning":"Large, great, or one million.","notes":"Examples: megastore, megabyte. Categories: Quantity; Size.","value":"mega-"}

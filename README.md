@@ -14,3 +14,19 @@ node scripts/sync-wikidata.mjs Q42
 ```
 
 The command performs one bounded lookup, stores the entity and claims, and reports the number of statements synchronized. It does not perform bulk synchronization.
+
+## Git database snapshots
+
+Export the current PostgreSQL state into deterministic, reviewable JSONL files:
+
+```bash
+npm run db:export
+```
+
+The files are written to `data/`. Re-import them after applying the schema migrations with:
+
+```bash
+npm run db:import
+```
+
+The export omits volatile timestamps, sorts records deterministically, and the import is duplicate-safe.
