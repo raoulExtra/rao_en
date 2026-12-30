@@ -26,6 +26,7 @@
 {"definition":"A piece of work that must be completed.","id":"111","notes":"AI interaction noun; Wikidata lexeme L5777.","part_of_speech":"noun","spelling":"task"}
 {"definition":"A plan, specification, or process for creating something; to plan or create.","id":"59","notes":"Component of AI model; supports both noun and verb usage.","part_of_speech":"noun/verb","spelling":"design"}
 {"definition":"A polite or formal appeal for something.","id":"107","notes":"AI interaction noun; Wikidata lexeme L5957.","part_of_speech":"noun","spelling":"request"}
+{"definition":"A property, quality, or characteristic belonging to someone or something.","id":"148","notes":"English noun; Wikidata lexeme L12570.","part_of_speech":"noun","spelling":"attribute"}
 {"definition":"A reply that addresses a question or problem.","id":"106","notes":"AI interaction noun; Wikidata lexeme L42.","part_of_speech":"noun","spelling":"answer"}
 {"definition":"A representation, pattern, example, or simplified description of a system or object.","id":"55","notes":"English noun; Wikidata lexeme L1329.","part_of_speech":"noun","spelling":"model"}
 {"definition":"A sentence or expression asking for information.","id":"105","notes":"AI interaction noun; Wikidata lexeme L784.","part_of_speech":"noun","spelling":"question"}
