@@ -94,6 +94,7 @@
 {"definition":"Require something because it is necessary.","id":"38","notes":"High-value usage/necessity verb; Wikidata lexeme L4307.","part_of_speech":"verb","spelling":"need"}
 {"definition":"Send data, goods, or information out of a system or place.","id":"118","notes":"Data workflow verb; Wikidata lexeme L7433.","part_of_speech":"verb","spelling":"export"}
 {"definition":"Separate into parts or calculate a quotient.","id":"70","notes":"Arithmetic verb; Wikidata lexeme L726.","part_of_speech":"verb","spelling":"divide"}
+{"definition":"Speak or communicate using words.","id":"122","notes":"English verb; Wikidata lexeme L379.","part_of_speech":"verb","spelling":"talk"}
 {"definition":"Take one number or quantity away from another.","id":"68","notes":"Arithmetic verb; Wikidata lexeme L1263.","part_of_speech":"verb","spelling":"subtract"}
 {"definition":"Talk or communicate using words.","id":"39","notes":"High-value communication verb; Wikidata lexeme L380.","part_of_speech":"verb","spelling":"speak"}
 {"definition":"The ability to learn, understand, reason, and solve problems.","id":"58","notes":"Component of artificial intelligence and AI model.","part_of_speech":"noun","spelling":"intelligence"}
