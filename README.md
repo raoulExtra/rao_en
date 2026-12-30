@@ -38,3 +38,9 @@ npm run db:save
 git add schema data
 git commit -m "Save database state"
 ```
+
+To verify that the committed snapshot exactly matches the current database:
+
+```bash
+npm run db:verify
+```
