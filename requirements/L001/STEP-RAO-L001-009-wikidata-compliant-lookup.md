@@ -46,5 +46,6 @@ Implement this step test-first:
 ## Current implementation
 
 - Client: `src/wikidata-client.mjs`
-- Tests: `tests/wikidata-client.test.mjs`
-- Current evidence: `npm test` passes 6 mocked lookup-client tests covering User-Agent identification, Q/L lookup, caching, retry backoff, and malformed-ID rejection.
+- Sync adapter: `src/wikidata-sync.mjs`
+- Tests: `tests/wikidata-client.test.mjs`, `tests/wikidata-sync.test.mjs`
+- Current evidence: `npm test` passes 13 tests covering User-Agent identification, Q/L lookup, caching, retry backoff, cancellation, claim synchronization, and malformed-ID rejection.
