@@ -24,3 +24,7 @@ The initial PostgreSQL schema is in `schema/postgres/001_initial.sql` and uses t
 - `sources`, `licences`, and `word_sources` for URL references, attribution, and licence tracking
 
 All relationships use foreign keys, cascade cleanup for word-owned associations, and uniqueness constraints to prevent duplicate normalized words and duplicate links.
+
+## Level 1 requirements
+
+- `REQ-RAO-001` — Store rao_en requirement files in the rao_en project folder. The requirement is registered in Dash under project `PRJ-002` and its Markdown record is stored in `requirements/` within this project.
