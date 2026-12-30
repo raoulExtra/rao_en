@@ -1,4 +1,6 @@
-const VOLATILE_FIELDS = new Set([
+const OMITTED_FIELDS = new Set([
+  'normalized_spelling',
+  'reference_url',
   'created_at',
   'updated_at',
   'retrieved_at',
@@ -16,7 +18,7 @@ function sortObject(value) {
 export function canonicalizeRows(rows) {
   return rows
     .map((row) => sortObject(Object.fromEntries(
-      Object.entries(row).filter(([key, value]) => !VOLATILE_FIELDS.has(key) && value !== undefined),
+      Object.entries(row).filter(([key, value]) => !OMITTED_FIELDS.has(key) && value !== undefined),
     )))
     .sort((a, b) => JSON.stringify(a).localeCompare(JSON.stringify(b)));
 }

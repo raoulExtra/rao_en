@@ -11,6 +11,10 @@ const TABLES = [
 ];
 const GENERATED = new Set(['normalized_spelling', 'reference_url']);
 const JSON_COLUMNS = new Set(['aliases', 'metadata', 'grammatical_info', 'value', 'qualifiers', 'source_references']);
+const ID_TABLES = new Set([
+  'licences', 'sources', 'words', 'word_types', 'prefixes', 'suffixes', 'emojis',
+  'lexemes', 'wikidata_entities', 'wikidata_properties', 'wikidata_statements', 'exclusions',
+]);
 const dataDir = path.resolve(process.cwd(), process.argv[2] || 'data');
 const pool = new Pool();
 const client = await pool.connect();
@@ -42,6 +46,16 @@ try {
     }
   }
   await client.query('COMMIT');
+  for (const table of TABLES.filter((name) => ID_TABLES.has(name))) {
+    await client.query(`
+      SELECT CASE
+        WHEN pg_get_serial_sequence($1, 'id') IS NULL THEN NULL
+        WHEN MAX(id) IS NULL THEN setval(pg_get_serial_sequence($1, 'id'), 1, false)
+        ELSE setval(pg_get_serial_sequence($1, 'id'), MAX(id), true)
+      END
+      FROM rao_en.${table}
+    `, [`rao_en.${table}`]);
+  }
   console.log(`Imported Git data from ${path.relative(process.cwd(), dataDir) || '.'}`);
 } catch (error) {
   await client.query('ROLLBACK');
