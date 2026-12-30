@@ -29,15 +29,15 @@ All relationships use foreign keys, cascade cleanup for word-owned associations,
 
 - `REQ-RAO-L001-001` — Store rao_en requirement files in the rao_en project folder. The requirement is registered in Dash under project `PRJ-002` and its Markdown record is stored in `requirements/L001/` within this project.
 - `REQ-RAO-L001-002` — Support synonyms and `see also` relationships for words, prefixes, and suffixes, including relationship types, notes, sources, and licences.
-- `REQ-RAO-L001-003` — Store lexemes and Wikidata-linked things, preserving stable lexeme IDs, local data, Wikidata identifiers, aliases, sources, and licences.
+- `REQ-RAO-L001-003` — Store lexemes and Wikidata links, preserving stable lexeme IDs, local data, Wikidata identifiers, aliases, sources, and licences.
 
 ### Level 1 implementation steps
 
-1. `STEP-RAO-L001-001` — Define the Level 1 data model for words, prefixes, suffixes, lexemes, things, sources, and licences.
-2. `STEP-RAO-L001-002` — Add stable lexeme IDs and lexeme-to-word/entity relationships.
+1. `STEP-RAO-L001-001` — Define the Level 1 data model for words, prefixes, suffixes, lexemes, sources, and licences.
+2. `STEP-RAO-L001-002` — Add stable lexeme IDs and lexeme-to-word/Wikidata relationships.
 3. `STEP-RAO-L001-003` — Add synonym and `see also` relationships for words, prefixes, and suffixes.
 4. `STEP-RAO-L001-004` — Add Wikidata Q-ID, label, description, alias, entity-type, URL, and retrieval metadata.
 5. `STEP-RAO-L001-005` — Add source, attribution, and licence provenance to imported and manually entered records.
-6. `STEP-RAO-L001-006` — Seed representative words, prefixes, suffixes, relationships, lexemes, and Wikidata-linked things.
+6. `STEP-RAO-L001-006` — Seed representative words, prefixes, suffixes, relationships, lexemes, and Wikidata links.
 7. `STEP-RAO-L001-007` — Add validation and query coverage for IDs, duplicates, relationships, and missing Wikidata matches.
 8. `STEP-RAO-L001-008` — Verify the complete Level 1 workflow and document the schema and data integrity evidence.
