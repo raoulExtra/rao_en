@@ -32,6 +32,18 @@ test('syncs an entity and its claims into the local store', async () => {
   assert.deepEqual(stored.statements[1].value, { type: 'string', value: 'https://example.test' });
 });
 
+test('uses lexeme lemmas and preserves forms and senses', async () => {
+  const client = { async lookup(id) {
+    return { id, lemmas: { en: { value: 'run' } }, language: 'Q1860', lexicalCategory: 'Q24905', forms: [{ id: 'L2-F1' }], senses: [{ id: 'L2-S1' }], claims: {} };
+  } };
+  let entity;
+  const store = { async upsertEntity(value) { entity = value; return { id: 1, wikidata_id: value.id }; }, async storeStatement() {} };
+  await syncWikidataEntity({ client, store, id: 'L2' });
+  assert.equal(entity.label, 'run');
+  assert.equal(entity.metadata.forms[0].id, 'L2-F1');
+  assert.equal(entity.metadata.senses[0].id, 'L2-S1');
+});
+
 test('sync handles entities without claims', async () => {
   const client = { async lookup(id) { return { id, labels: {}, descriptions: {}, aliases: {} }; } };
   let entity;

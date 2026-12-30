@@ -1,5 +1,5 @@
 function languageValue(values, language = 'en') {
-  return values?.[language]?.value || null;
+  return values?.[language]?.value || Object.values(values || {})[0]?.value || null;
 }
 
 function normalizeClaimValue(datavalue) {
@@ -21,10 +21,16 @@ export async function syncWikidataEntity({ client, store, id, signal = undefined
   const entity = await client.lookup(id, { signal });
   const storedEntity = await store.upsertEntity({
     id: entity.id,
-    label: languageValue(entity.labels),
+    label: languageValue(entity.labels || entity.lemmas),
     description: languageValue(entity.descriptions),
     aliases: entity.aliases?.en || [],
-    metadata: { rawId: entity.id },
+    metadata: {
+      rawId: entity.id,
+      lexicalCategory: entity.lexicalCategory || null,
+      language: entity.language || null,
+      forms: entity.forms || [],
+      senses: entity.senses || [],
+    },
   });
   const statements = [];
   for (const [propertyId, claims] of Object.entries(entity.claims || {})) {

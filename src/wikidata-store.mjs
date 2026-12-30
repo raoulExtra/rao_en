@@ -22,7 +22,12 @@ export function createWikidataStore({ db }) {
          aliases = CASE WHEN EXCLUDED.aliases = '[]'::jsonb THEN wikidata_entities.aliases ELSE EXCLUDED.aliases END,
          entity_type = COALESCE(EXCLUDED.entity_type, wikidata_entities.entity_type),
          retrieved_at = EXCLUDED.retrieved_at,
-         source_id = EXCLUDED.source_id, licence_id = EXCLUDED.licence_id, metadata = EXCLUDED.metadata
+         source_id = EXCLUDED.source_id, licence_id = EXCLUDED.licence_id,
+         metadata = CASE
+           WHEN EXCLUDED.metadata = jsonb_build_object('rawId', wikidata_entities.wikidata_id)
+           THEN wikidata_entities.metadata
+           ELSE EXCLUDED.metadata
+         END
        RETURNING id, wikidata_id`,
       [id, entityKind, label, description, JSON.stringify(aliases), entityType, retrievedAt, sourceId, licenceId, JSON.stringify(metadata)],
     );
@@ -49,9 +54,11 @@ export function createWikidataStore({ db }) {
 
   async function storeStatement(input) {
     const statement = normalizeStatement(input);
-    const subject = await upsertEntity({ id: statement.subjectId });
+    const subject = await upsertEntity({ id: statement.subjectId, metadata: { rawId: statement.subjectId } });
     const property = await upsertProperty({ id: statement.propertyId });
-    const valueEntity = statement.valueEntityId ? await upsertEntity({ id: statement.valueEntityId }) : null;
+    const valueEntity = statement.valueEntityId
+      ? await upsertEntity({ id: statement.valueEntityId, metadata: { rawId: statement.valueEntityId } })
+      : null;
     const statementHash = hashStatement(statement);
     const result = await db.query(
       `INSERT INTO rao_en.wikidata_statements
