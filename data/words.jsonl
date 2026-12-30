@@ -95,6 +95,7 @@
 {"definition":"Marking an infinitive or direction toward an action or destination.","id":"15","notes":"Extracted from an English gloss of Wikidata lexeme L9.","part_of_speech":"preposition","spelling":"to"}
 {"definition":"Move or travel from one place or state to another.","id":"25","notes":"High-value English verb coverage: movement. Wikidata lexeme L3006.","part_of_speech":"verb","spelling":"go"}
 {"definition":"Move or travel toward or arrive at a place.","id":"35","notes":"High-value movement verb; Wikidata lexeme L3210.","part_of_speech":"verb","spelling":"come"}
+{"definition":"Not mixed, diluted, contaminated, or combined with anything else; complete or genuine.","id":"143","notes":"English adjective; Wikidata lexeme L12499.","part_of_speech":"adjective","spelling":"pure"}
 {"definition":"Not true, incorrect, or deceptive.","id":"64","notes":"English adjective; Wikidata lexeme L4059.","part_of_speech":"adjective","spelling":"false"}
 {"definition":"Obtain, carry, or move something with oneself.","id":"27","notes":"High-value English verb coverage: transfer. Wikidata lexeme L3041.","part_of_speech":"verb","spelling":"take"}
 {"definition":"Obtain, develop, or trace something from a source or origin.","id":"73","notes":"Data and reasoning verb; Wikidata lexeme L1818.","part_of_speech":"verb","spelling":"derive"}
