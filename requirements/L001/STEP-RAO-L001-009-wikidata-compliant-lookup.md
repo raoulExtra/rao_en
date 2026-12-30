@@ -47,5 +47,6 @@ Implement this step test-first:
 
 - Client: `src/wikidata-client.mjs`
 - Sync adapter: `src/wikidata-sync.mjs`
+- Single-entry CLI: `scripts/sync-wikidata.mjs`
 - Tests: `tests/wikidata-client.test.mjs`, `tests/wikidata-sync.test.mjs`
 - Current evidence: `npm test` passes 13 tests covering User-Agent identification, Q/L lookup, caching, retry backoff, cancellation, claim synchronization, and malformed-ID rejection.
