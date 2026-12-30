@@ -109,3 +109,7 @@
 {"entity_id":"3498","lexeme_id":"111","notes":"English data-model noun lexeme.","relationship":"same_as"}
 {"entity_id":"3511","lexeme_id":"112","notes":"English data-model noun lexeme.","relationship":"same_as"}
 {"entity_id":"3533","lexeme_id":"113","notes":"English data-model noun lexeme.","relationship":"same_as"}
+{"entity_id":"3548","lexeme_id":"114","notes":"English data-structure verb lexeme.","relationship":"same_as"}
+{"entity_id":"3561","lexeme_id":"115","notes":"English data-structure verb lexeme.","relationship":"same_as"}
+{"entity_id":"3575","lexeme_id":"116","notes":"English data-structure verb lexeme.","relationship":"same_as"}
+{"entity_id":"3602","lexeme_id":"117","notes":"English data-structure verb lexeme.","relationship":"same_as"}

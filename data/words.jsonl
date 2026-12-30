@@ -53,6 +53,7 @@
 {"definition":"Combine numbers or quantities to calculate a total.","id":"67","notes":"Arithmetic verb; Wikidata lexeme L1262.","part_of_speech":"verb","spelling":"add"}
 {"definition":"Come to be or change into a state or condition.","id":"16","notes":"Extracted from an English gloss of Wikidata lexeme L9.","part_of_speech":"verb","spelling":"become"}
 {"definition":"Concerning or relating to a subject; on the topic of.","id":"123","notes":"English preposition; Wikidata lexeme L2459.","part_of_speech":"preposition","spelling":"about"}
+{"definition":"Connect or associate two or more things.","id":"139","notes":"Data-structure/workflow verb; Wikidata lexeme L85.","part_of_speech":"verb","spelling":"link"}
 {"definition":"Connect, relate, or link one thing with another; a person connected with an organization.","id":"61","notes":"Component of AI model relationships; supports both verb and noun usage.","part_of_speech":"verb/noun","spelling":"associate"}
 {"definition":"Constituent parts or components.","id":"10","notes":"Extracted from an English gloss of Wikidata lexeme L9.","part_of_speech":"noun","spelling":"elements"}
 {"definition":"Construct or create by putting parts together.","id":"34","notes":"High-value creation verb; Wikidata lexeme L16.","part_of_speech":"verb","spelling":"build"}
@@ -82,7 +83,9 @@
 {"definition":"Information given in response to an action or result.","id":"116","notes":"AI interaction noun; Wikidata lexeme L33087.","part_of_speech":"noun","spelling":"feedback"}
 {"definition":"Information or a result produced by a system.","id":"102","notes":"AI interaction noun; Wikidata lexeme L10150.","part_of_speech":"noun","spelling":"output"}
 {"definition":"Information or data supplied to a system.","id":"101","notes":"AI interaction noun; Wikidata lexeme L10149.","part_of_speech":"noun","spelling":"input"}
+{"definition":"Insert or place an item onto the top of a stack or move something forward.","id":"140","notes":"Stack/workflow verb; Wikidata lexeme L3432.","part_of_speech":"verb","spelling":"push"}
 {"definition":"Keep, preserve, or place data or objects for later use.","id":"76","notes":"Data and persistence verb; Wikidata lexeme L3703.","part_of_speech":"verb","spelling":"store"}
+{"definition":"Look at or inspect the top item without removing it.","id":"142","notes":"Stack/data-structure verb; Wikidata lexeme L18118.","part_of_speech":"verb","spelling":"peek"}
 {"definition":"Made by humans rather than occurring naturally.","id":"19","notes":"Extracted from an English gloss of Wikidata lexeme L9.","part_of_speech":"adjective","spelling":"man-made"}
 {"definition":"Made or produced by human effort rather than occurring naturally.","id":"57","notes":"Component of AI model; see also AI model.","part_of_speech":"adjective","spelling":"artificial"}
 {"definition":"Make or produce, especially on an industrial scale.","id":"17","notes":"Extracted from an English gloss of Wikidata lexeme L9.","part_of_speech":"verb","spelling":"manufacture"}
@@ -104,6 +107,7 @@
 {"definition":"Present-participle form of create.","id":"4","notes":"Form of the Wikidata lexeme L9.","part_of_speech":"verb","spelling":"creating"}
 {"definition":"Receive property, characteristics, or obligations from a predecessor or source.","id":"74","notes":"Data and lineage verb; Wikidata lexeme L36782.","part_of_speech":"verb","spelling":"inherit"}
 {"definition":"Recently made, formed, or brought into existence.","id":"7","notes":"Extracted from an English gloss of Wikidata lexeme L9.","part_of_speech":"adjective","spelling":"new"}
+{"definition":"Remove and return the top item from a stack or produce a sudden event.","id":"141","notes":"Stack/workflow verb; Wikidata lexeme L6915.","part_of_speech":"verb","spelling":"pop"}
 {"definition":"Represented by letters or recorded in writing.","id":"95","notes":"Inflected form of write; phrase component of spelling definition.","part_of_speech":"adjective","spelling":"written"}
 {"definition":"Require something because it is necessary.","id":"38","notes":"High-value usage/necessity verb; Wikidata lexeme L4307.","part_of_speech":"verb","spelling":"need"}
 {"definition":"Send data, goods, or information out of a system or place.","id":"118","notes":"Data workflow verb; Wikidata lexeme L7433.","part_of_speech":"verb","spelling":"export"}
