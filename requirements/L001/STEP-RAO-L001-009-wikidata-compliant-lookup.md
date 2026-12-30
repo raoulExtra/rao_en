@@ -27,9 +27,18 @@ Implement code that looks up `rao_en` entries in Wikidata while respecting appli
 - Tests cover successful lookup, not-found results, rate limiting, retries, caching, cancellation, and malformed responses.
 - The implementation documents the relevant Wikidata usage and licensing rules it follows.
 
+## Test-first implementation
+
+Implement this step test-first:
+
+1. Write failing tests for request construction, identifier lookup, rate limiting, retries, caching, cancellation, malformed responses, and policy violations.
+2. Implement the smallest lookup client that makes the tests pass.
+3. Add the live Wikidata adapter only after the mocked behavior is covered.
+4. Refactor only after the complete automated suite passes.
+
 ## Verification
 
 - Review the implementation against current Wikidata API and Wikimedia reuse guidance before release.
-- Run automated tests with mocked API responses.
+- Run automated tests with mocked API responses and record the initial failing and final passing results.
 - Verify a small live lookup manually without performing an unbounded bulk request.
 - Record the request policy, attribution, licence, and test evidence.
