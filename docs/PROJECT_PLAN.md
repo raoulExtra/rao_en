@@ -22,6 +22,9 @@ The initial PostgreSQL schema is in `schema/postgres/001_initial.sql` and uses t
 - `prefixes`, `suffixes`, and their word relationship tables
 - `emojis` and `word_emojis` for emoji associations
 - `sources`, `licences`, and `word_sources` for URL references, attribution, and licence tracking
+- `lexemes` for stable local lexeme IDs and lexical metadata
+- `wikidata_entities`, `wikidata_properties`, and `wikidata_statements` for Q-items, L-lexemes, P-properties, typed values, qualifiers, references, and provenance
+- entity-link tables connecting Wikidata records to words, prefixes, suffixes, and lexemes
 
 All relationships use foreign keys, cascade cleanup for word-owned associations, and uniqueness constraints to prevent duplicate normalized words and duplicate links.
 
