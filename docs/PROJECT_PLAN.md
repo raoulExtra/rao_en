@@ -11,3 +11,16 @@ Build a database of known English words and their exclusions, including:
 - The licences associated with those references and other project data
 
 The project should keep these relationships structured, searchable, and traceable so that each word record can be reviewed along with its exclusions, linguistic metadata, emoji associations, sources, and licence information.
+
+## PostgreSQL schema
+
+The initial PostgreSQL schema is in `schema/postgres/001_initial.sql` and uses the `rao_en` schema. It provides:
+
+- `words` for canonical spellings, definitions, and notes
+- `exclusions` for excluded alternatives and reasons
+- `word_types` and `word_word_types` for grammatical or other classifications
+- `prefixes`, `suffixes`, and their word relationship tables
+- `emojis` and `word_emojis` for emoji associations
+- `sources`, `licences`, and `word_sources` for URL references, attribution, and licence tracking
+
+All relationships use foreign keys, cascade cleanup for word-owned associations, and uniqueness constraints to prevent duplicate normalized words and duplicate links.
