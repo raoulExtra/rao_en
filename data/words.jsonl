@@ -24,6 +24,7 @@
 {"definition":"A serious disagreement, incompatibility, or active opposition.","id":"85","notes":"English noun; Wikidata lexeme L6360.","part_of_speech":"noun","spelling":"conflict"}
 {"definition":"A state, circumstance, or requirement that affects something.","id":"86","notes":"English noun; Wikidata lexeme L3950.","part_of_speech":"noun","spelling":"condition"}
 {"definition":"A statement explaining the meaning of a word, phrase, or concept.","id":"91","notes":"English noun; Wikidata lexeme L7493.","part_of_speech":"noun","spelling":"definition"}
+{"definition":"A subject or matter discussed, studied, or addressed.","id":"124","notes":"English noun; Wikidata lexeme L6923.","part_of_speech":"noun","spelling":"topic"}
 {"definition":"A thing that is known or proven to be true.","id":"65","notes":"English noun; Wikidata lexeme L4051.","part_of_speech":"noun","spelling":"fact"}
 {"definition":"A unit of language consisting of one or more spoken or written sounds or letters.","id":"94","notes":"Phrase component of spelling definition; Wikidata lexeme L3345.","part_of_speech":"noun","spelling":"word"}
 {"definition":"A written symbol representing a sound or part of a word.","id":"99","notes":"Phrase component of spelling definition; Wikidata lexeme L4178.","part_of_speech":"noun","spelling":"letter"}
@@ -40,6 +41,7 @@
 {"definition":"Check or establish that something is true, accurate, or valid.","id":"119","notes":"Data quality verb; Wikidata lexeme L49994.","part_of_speech":"verb","spelling":"verify"}
 {"definition":"Combine numbers or quantities to calculate a total.","id":"67","notes":"Arithmetic verb; Wikidata lexeme L1262.","part_of_speech":"verb","spelling":"add"}
 {"definition":"Come to be or change into a state or condition.","id":"16","notes":"Extracted from an English gloss of Wikidata lexeme L9.","part_of_speech":"verb","spelling":"become"}
+{"definition":"Concerning or relating to a subject; on the topic of.","id":"123","notes":"English preposition; Wikidata lexeme L2459.","part_of_speech":"preposition","spelling":"about"}
 {"definition":"Connect, relate, or link one thing with another; a person connected with an organization.","id":"61","notes":"Component of AI model relationships; supports both verb and noun usage.","part_of_speech":"verb/noun","spelling":"associate"}
 {"definition":"Constituent parts or components.","id":"10","notes":"Extracted from an English gloss of Wikidata lexeme L9.","part_of_speech":"noun","spelling":"elements"}
 {"definition":"Construct or create by putting parts together.","id":"34","notes":"High-value creation verb; Wikidata lexeme L16.","part_of_speech":"verb","spelling":"build"}
