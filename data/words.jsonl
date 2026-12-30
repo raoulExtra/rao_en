@@ -102,9 +102,11 @@
 {"definition":"The act or process of building or making something.","id":"45","notes":"Semantic noun associated with build — creation.","part_of_speech":"noun","spelling":"construction"}
 {"definition":"The act or process of moving.","id":"46","notes":"Semantic noun associated with come — movement.","part_of_speech":"noun","spelling":"movement"}
 {"definition":"The activity or result of forming words in written form.","id":"51","notes":"Semantic noun associated with write — communication.","part_of_speech":"noun","spelling":"writing"}
+{"definition":"The beginning of an activity, process, or period.","id":"120","notes":"English noun; Wikidata lexeme L28008.","part_of_speech":"noun","spelling":"start"}
 {"definition":"The circumstances or information needed to understand something.","id":"110","notes":"AI interaction noun; Wikidata lexeme L6065.","part_of_speech":"noun","spelling":"context"}
 {"definition":"The condition of being required or indispensable.","id":"49","notes":"Semantic noun associated with need — usage/necessity.","part_of_speech":"noun","spelling":"necessity"}
 {"definition":"The expression of thoughts or feelings through spoken words.","id":"50","notes":"Semantic noun associated with speak — communication.","part_of_speech":"noun","spelling":"speech"}
+{"definition":"The final part or point of an activity, process, or period.","id":"121","notes":"English noun; Wikidata lexeme L4024.","part_of_speech":"noun","spelling":"end"}
 {"definition":"The process of doing something or an exertion of power.","id":"44","notes":"Semantic noun associated with act — action.","part_of_speech":"noun","spelling":"action"}
 {"definition":"The state of being or occurring.","id":"13","notes":"Semantic noun associated with live — existence.","part_of_speech":"noun","spelling":"existence"}
 {"definition":"The state or right of possessing something.","id":"43","notes":"Semantic noun associated with own — possession.","part_of_speech":"noun","spelling":"ownership"}
