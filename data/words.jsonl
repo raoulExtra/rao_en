@@ -16,6 +16,7 @@
 {"definition":"A manner, method, or route for doing or reaching something.","id":"93","notes":"Phrase component of spelling definition; Wikidata lexeme L3221.","part_of_speech":"noun","spelling":"way"}
 {"definition":"A mention, pointer, or source used to identify or support something.","id":"128","notes":"English noun; Wikidata lexeme L5785.","part_of_speech":"noun","spelling":"reference"}
 {"definition":"A particular order in which related things follow one another.","id":"97","notes":"Phrase component of spelling definition; Wikidata lexeme L6469.","part_of_speech":"noun","spelling":"sequence"}
+{"definition":"A particular part, feature, or way of considering something.","id":"146","notes":"English noun; Wikidata lexeme L14674.","part_of_speech":"noun","spelling":"aspect"}
 {"definition":"A person or system that acts on behalf of another.","id":"114","notes":"AI interaction noun; Wikidata lexeme L5870.","part_of_speech":"noun","spelling":"agent"}
 {"definition":"A person or system that helps another person.","id":"113","notes":"AI interaction noun; Wikidata lexeme L8973.","part_of_speech":"noun","spelling":"assistant"}
 {"definition":"A person or thing that is contrary or reverse to another.","id":"62","notes":"English noun; Wikidata lexeme L324750.","part_of_speech":"noun","spelling":"opposite"}
@@ -56,6 +57,7 @@
 {"definition":"Concerning or relating to a subject; on the topic of.","id":"123","notes":"English preposition; Wikidata lexeme L2459.","part_of_speech":"preposition","spelling":"about"}
 {"definition":"Connect or associate two or more things.","id":"139","notes":"Data-structure/workflow verb; Wikidata lexeme L85.","part_of_speech":"verb","spelling":"link"}
 {"definition":"Connect, relate, or link one thing with another; a person connected with an organization.","id":"61","notes":"Component of AI model relationships; supports both verb and noun usage.","part_of_speech":"verb/noun","spelling":"associate"}
+{"definition":"Connected with a particular part, feature, or perspective of something.","id":"147","notes":"Compound adjective related to virtual; no direct English Wikidata lexeme found.","part_of_speech":"adjective","spelling":"aspect-related"}
 {"definition":"Constituent parts or components.","id":"10","notes":"Extracted from an English gloss of Wikidata lexeme L9.","part_of_speech":"noun","spelling":"elements"}
 {"definition":"Construct or create by putting parts together.","id":"34","notes":"High-value creation verb; Wikidata lexeme L16.","part_of_speech":"verb","spelling":"build"}
 {"definition":"Create, produce, or cause something to exist.","id":"5","notes":"High-value English verb coverage: creation. Wikidata lexeme L3036.","part_of_speech":"verb","spelling":"make"}
