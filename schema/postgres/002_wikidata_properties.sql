@@ -1,6 +1,6 @@
 CREATE TABLE IF NOT EXISTS rao_en.lexemes (
     id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
-    lexeme_id TEXT NOT NULL UNIQUE,
+    lexeme_id BIGINT NOT NULL UNIQUE,
     written_form TEXT NOT NULL,
     language_code TEXT NOT NULL DEFAULT 'en',
     grammatical_info JSONB NOT NULL DEFAULT '{}'::jsonb,
@@ -8,7 +8,6 @@ CREATE TABLE IF NOT EXISTS rao_en.lexemes (
     notes TEXT NOT NULL DEFAULT '',
     created_at TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP,
     updated_at TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP,
-    CHECK (lexeme_id ~ '^LEX-[0-9]{6,}$')
 );
 
 CREATE TABLE IF NOT EXISTS rao_en.wikidata_entities (

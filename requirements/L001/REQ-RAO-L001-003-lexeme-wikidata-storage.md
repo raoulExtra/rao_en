@@ -17,7 +17,7 @@ The `rao_en` database must store lexemes with links to Wikidata where a correspo
 
 ## Acceptance criteria
 
-- A lexeme has a stable, unique lexeme ID and can be stored with its written form, language, grammatical or lexical information, and meaning.
+- A lexeme has a stable, unique BIGINT lexeme ID and can be stored with its written form, language, grammatical or lexical information, and meaning.
 - A Wikidata Q-ID can be stored and validated in a consistent format such as `Q42`.
 - Wikidata labels, descriptions, aliases, entity type, and reference URL can be stored without replacing the local record.
 - A lexeme may exist without a Wikidata match, and a Wikidata match may be added later.
