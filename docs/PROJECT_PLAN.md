@@ -41,3 +41,4 @@ All relationships use foreign keys, cascade cleanup for word-owned associations,
 6. `STEP-RAO-L001-006` — Seed representative words, prefixes, suffixes, relationships, lexemes, and Wikidata links.
 7. `STEP-RAO-L001-007` — Add validation and query coverage for IDs, duplicates, relationships, and missing Wikidata matches.
 8. `STEP-RAO-L001-008` — Verify the complete Level 1 workflow and document the schema and data integrity evidence.
+9. `STEP-RAO-L001-009` — Implement Wikidata-compliant entry lookup with documented API use, rate limiting, caching, attribution, licensing, and review controls.
