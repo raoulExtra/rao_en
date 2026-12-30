@@ -18,7 +18,8 @@ Extend `rao_en` so Wikidata lookups can retain reusable properties and statement
 ## Acceptance criteria
 
 - Wikidata item IDs (`Q...`) and lexeme IDs (`L...`) can be linked to local records.
-- Wikidata property IDs (`P...`) are stored as generic statement predicates.
+- Wikidata property IDs (`P...`) are stored as generic statement predicates and validated against the `P`-identifier format.
+- Property validation distinguishes syntactically valid properties, known properties, deprecated properties, and unknown properties without silently discarding data.
 - Statements support item, lexeme, string, URL, quantity, time, and coordinate values.
 - Statement rank, qualifiers, references, retrieval time, and source/licence metadata are retained.
 - The initial property mapping documents `P31` (instance of), `P279` (subclass of), `P1889` (different from), `P856` (official website), `P18` (image), `P274` (chemical formula), and `P577` (publication date).
@@ -28,6 +29,6 @@ Extend `rao_en` so Wikidata lookups can retain reusable properties and statement
 ## Verification
 
 - Add the generic Wikidata entity, property, and statement schema.
-- Add validation for Q-, L-, and P-identifiers.
+- Add validation for Q-, L-, and P-identifiers, including property status and unknown-property handling.
 - Test storage and retrieval using mocked Wikidata responses.
 - Record the property mapping and licence/provenance evidence.
