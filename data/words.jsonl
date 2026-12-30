@@ -1,3 +1,5 @@
+{"definition":"A category, kind, or classification of something.","id":"136","notes":"Data-model noun; Wikidata lexeme L5348.","part_of_speech":"noun","spelling":"type"}
+{"definition":"A classification that specifies the kind of value data can contain.","id":"135","notes":"Programming/database noun; Wikidata lexeme L14844.","part_of_speech":"noun","spelling":"datatype"}
 {"definition":"A computational model trained or designed to perform tasks associated with artificial intelligence.","id":"56","notes":"Compound term; see also model. AI means artificial intelligence.","part_of_speech":"noun","spelling":"AI model"}
 {"definition":"A condition or need that must be satisfied.","id":"87","notes":"English noun; Wikidata lexeme L6431.","part_of_speech":"noun","spelling":"requirement"}
 {"definition":"A connection or association between people, things, or concepts.","id":"89","notes":"English noun; Wikidata lexeme L3744.","part_of_speech":"noun","spelling":"relationship"}
@@ -68,6 +70,7 @@
 {"definition":"Express or communicate words or information.","id":"30","notes":"High-value English verb coverage: communication. Wikidata lexeme L381.","part_of_speech":"verb","spelling":"say"}
 {"definition":"Expressing association, origin, or relation.","id":"98","notes":"Phrase component of spelling definition; Wikidata lexeme L2986.","part_of_speech":"preposition","spelling":"of"}
 {"definition":"Expressing movement or transformation to a state or condition.","id":"12","notes":"Extracted from an English gloss of Wikidata lexeme L9.","part_of_speech":"preposition","spelling":"into"}
+{"definition":"Facts, values, or information represented for processing or communication.","id":"134","notes":"Data-model noun; Wikidata lexeme L2013.","part_of_speech":"noun","spelling":"data"}
 {"definition":"For the reason that; introducing a cause.","id":"82","notes":"English conjunction; Wikidata lexeme L3227.","part_of_speech":"conjunction","spelling":"because"}
 {"definition":"In accordance with fact or reality; correct or genuine.","id":"63","notes":"English adjective; Wikidata lexeme L1315.","part_of_speech":"adjective","spelling":"true"}
 {"definition":"In that case or as a consequence; also used to indicate sequence.","id":"81","notes":"English conjunction; Wikidata lexeme L1552769.","part_of_speech":"conjunction","spelling":"then"}
