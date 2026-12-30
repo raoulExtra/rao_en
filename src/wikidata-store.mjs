@@ -16,8 +16,12 @@ export function createWikidataStore({ db }) {
         (wikidata_id, entity_kind, label, description, aliases, entity_type, retrieved_at, source_id, licence_id, metadata)
        VALUES ($1, $2, $3, $4, $5::jsonb, $6, $7, $8, $9, $10::jsonb)
        ON CONFLICT (wikidata_id) DO UPDATE SET
-         entity_kind = EXCLUDED.entity_kind, label = EXCLUDED.label, description = EXCLUDED.description,
-         aliases = EXCLUDED.aliases, entity_type = EXCLUDED.entity_type, retrieved_at = EXCLUDED.retrieved_at,
+         entity_kind = EXCLUDED.entity_kind,
+         label = COALESCE(EXCLUDED.label, wikidata_entities.label),
+         description = COALESCE(EXCLUDED.description, wikidata_entities.description),
+         aliases = CASE WHEN EXCLUDED.aliases = '[]'::jsonb THEN wikidata_entities.aliases ELSE EXCLUDED.aliases END,
+         entity_type = COALESCE(EXCLUDED.entity_type, wikidata_entities.entity_type),
+         retrieved_at = EXCLUDED.retrieved_at,
          source_id = EXCLUDED.source_id, licence_id = EXCLUDED.licence_id, metadata = EXCLUDED.metadata
        RETURNING id, wikidata_id`,
       [id, entityKind, label, description, JSON.stringify(aliases), entityType, retrievedAt, sourceId, licenceId, JSON.stringify(metadata)],
