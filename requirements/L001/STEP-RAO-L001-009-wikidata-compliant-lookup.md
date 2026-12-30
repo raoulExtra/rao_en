@@ -47,4 +47,4 @@ Implement this step test-first:
 
 - Client: `src/wikidata-client.mjs`
 - Tests: `tests/wikidata-client.test.mjs`
-- Current evidence: `npm test` passes 4 mocked lookup-client tests covering User-Agent identification, Q/L lookup, caching, retry backoff, and malformed-ID rejection.
+- Current evidence: `npm test` passes 6 mocked lookup-client tests covering User-Agent identification, Q/L lookup, caching, retry backoff, and malformed-ID rejection.

@@ -2,7 +2,7 @@
 id: STEP-RAO-L001-010
 level: 1
 kind: step
-status: proposed
+status: in_progress
 priority: P1
 title: Store Wikidata properties and statements
 depends_on: [STEP-RAO-L001-003, STEP-RAO-L001-009]
@@ -32,3 +32,9 @@ Extend `rao_en` so Wikidata lookups can retain reusable properties and statement
 - Add validation for Q-, L-, and P-identifiers, including property status and unknown-property handling.
 - Test storage and retrieval using mocked Wikidata responses.
 - Record the property mapping and licence/provenance evidence.
+
+## Current implementation
+
+- Validation and normalization: `src/wikidata-properties.mjs`
+- Tests: `tests/wikidata-properties.test.mjs`
+- Current evidence: `npm test` passes 9 tests covering Q/L/P identifier validation, typed statements, ranks, qualifiers, references, and malformed input.

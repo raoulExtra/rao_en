@@ -55,6 +55,27 @@ test('retries rate limits and transient server failures with backoff', async () 
   assert.deepEqual(waits, [1, 2]);
 });
 
+test('returns a clear not-found error for a valid missing identifier', async () => {
+  const client = createWikidataClient({
+    minIntervalMs: 0,
+    fetchImpl: async () => new Response(JSON.stringify({ entities: {} }), { status: 200 }),
+  });
+  await assert.rejects(client.lookup('Q999999999'), /Q999999999 was not found/);
+});
+
+test('propagates cancellation to the Wikidata request', async () => {
+  const controller = new AbortController();
+  controller.abort();
+  const client = createWikidataClient({
+    minIntervalMs: 0,
+    fetchImpl: async (_url, options) => {
+      assert.equal(options.signal, controller.signal);
+      throw new DOMException('Aborted', 'AbortError');
+    },
+  });
+  await assert.rejects(client.lookup('Q42', { signal: controller.signal }), /Aborted/);
+});
+
 test('rejects malformed identifiers before making a request', async () => {
   let calls = 0;
   const client = createWikidataClient({ fetchImpl: async () => { calls += 1; } });
