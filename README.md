@@ -44,3 +44,9 @@ To verify that the committed snapshot exactly matches the current database:
 ```bash
 npm run db:verify
 ```
+
+Validate all PostgreSQL migrations against the configured database:
+
+```bash
+npm run db:schema-test
+```
