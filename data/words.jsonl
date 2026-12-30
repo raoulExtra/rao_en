@@ -9,6 +9,7 @@
 {"definition":"A definite article referring to a specific person, thing, or group.","id":"92","notes":"Phrase component of spelling definition.","part_of_speech":"definite article","spelling":"the"}
 {"definition":"A desired result or objective.","id":"112","notes":"AI interaction noun; Wikidata lexeme L4097.","part_of_speech":"noun","spelling":"goal"}
 {"definition":"A manner, method, or route for doing or reaching something.","id":"93","notes":"Phrase component of spelling definition; Wikidata lexeme L3221.","part_of_speech":"noun","spelling":"way"}
+{"definition":"A mention, pointer, or source used to identify or support something.","id":"128","notes":"English noun; Wikidata lexeme L5785.","part_of_speech":"noun","spelling":"reference"}
 {"definition":"A particular order in which related things follow one another.","id":"97","notes":"Phrase component of spelling definition; Wikidata lexeme L6469.","part_of_speech":"noun","spelling":"sequence"}
 {"definition":"A person or system that acts on behalf of another.","id":"114","notes":"AI interaction noun; Wikidata lexeme L5870.","part_of_speech":"noun","spelling":"agent"}
 {"definition":"A person or system that helps another person.","id":"113","notes":"AI interaction noun; Wikidata lexeme L8973.","part_of_speech":"noun","spelling":"assistant"}
@@ -112,6 +113,7 @@
 {"definition":"The condition of being required or indispensable.","id":"49","notes":"Semantic noun associated with need — usage/necessity.","part_of_speech":"noun","spelling":"necessity"}
 {"definition":"The expression of thoughts or feelings through spoken words.","id":"50","notes":"Semantic noun associated with speak — communication.","part_of_speech":"noun","spelling":"speech"}
 {"definition":"The final part or point of an activity, process, or period.","id":"121","notes":"English noun; Wikidata lexeme L4024.","part_of_speech":"noun","spelling":"end"}
+{"definition":"The individual person or thing considered as the subject of its own awareness or action.","id":"127","notes":"English noun; Wikidata lexeme L3584. The pronoun sense is also relevant to self-reference.","part_of_speech":"noun","spelling":"self"}
 {"definition":"The process of doing something or an exertion of power.","id":"44","notes":"Semantic noun associated with act — action.","part_of_speech":"noun","spelling":"action"}
 {"definition":"The state of being or occurring.","id":"13","notes":"Semantic noun associated with live — existence.","part_of_speech":"noun","spelling":"existence"}
 {"definition":"The state or right of possessing something.","id":"43","notes":"Semantic noun associated with own — possession.","part_of_speech":"noun","spelling":"ownership"}
