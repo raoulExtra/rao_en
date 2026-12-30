@@ -2,7 +2,7 @@
 id: STEP-RAO-L001-009
 level: 1
 kind: step
-status: proposed
+status: in_progress
 priority: P1
 title: Implement Wikidata-compliant entry lookup
 depends_on: [STEP-RAO-L001-004, STEP-RAO-L001-005]
@@ -42,3 +42,9 @@ Implement this step test-first:
 - Run automated tests with mocked API responses and record the initial failing and final passing results.
 - Verify a small live lookup manually without performing an unbounded bulk request.
 - Record the request policy, attribution, licence, and test evidence.
+
+## Current implementation
+
+- Client: `src/wikidata-client.mjs`
+- Tests: `tests/wikidata-client.test.mjs`
+- Current evidence: `npm test` passes 4 mocked lookup-client tests covering User-Agent identification, Q/L lookup, caching, retry backoff, and malformed-ID rejection.
