@@ -36,5 +36,6 @@ Extend `rao_en` so Wikidata lookups can retain reusable properties and statement
 ## Current implementation
 
 - Validation and normalization: `src/wikidata-properties.mjs`
-- Tests: `tests/wikidata-properties.test.mjs`
-- Current evidence: `npm test` passes 9 tests covering Q/L/P identifier validation, typed statements, ranks, qualifiers, references, and malformed input.
+- Persistence adapter: `src/wikidata-store.mjs`
+- Tests: `tests/wikidata-properties.test.mjs`, `tests/wikidata-store.test.mjs`
+- Current evidence: `npm test` passes 11 tests covering Q/L/P identifier validation, typed statements, ranks, qualifiers, references, persistence, and malformed input.
